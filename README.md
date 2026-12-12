@@ -40,7 +40,7 @@
 
 ## 👩‍💻 About Me
 
-I am a **QA Automation Engineer with over three years of experience in software quality assurance**, currently working at **Bionexo** with the **Tasy healthcare management system**, previously part of Philips.
+I am a **QA Automation Engineer working in software quality assurance since 2023**, currently at **Bionexo**, continuing my work with the **Tasy healthcare management system**, formerly part of Philips.
 
 My professional experience includes automated web and API testing, functional and exploratory testing, regression testing, and writing BDD scenarios within Agile/Scrum teams.
 
@@ -126,7 +126,7 @@ AI-generated suggestions require technical review, independent validation, and a
 
 ## 📫 Connect
 
-**LinkedIn:** [Michelle Bonnamain](https://www.linkedin.com/in/michelle-bonnamain/)
+**LinkedIn:** [Michelle Bonnamain](https://www.linkedin.com/in/michellebonnamain)
 
 **GitHub:** [bonnamainmichelle](https://github.com/bonnamainmichelle)
 
