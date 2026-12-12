@@ -42,11 +42,9 @@
 
 I am a **QA Automation Engineer with over three years of experience in software quality assurance**, currently working at **Bionexo** with the **Tasy healthcare management system**, previously part of Philips.
 
-My professional experience includes automated web and API testing, functional testing, exploratory testing, regression testing, and BDD scenarios within Agile/Scrum teams.
+My professional experience includes automated web and API testing, functional and exploratory testing, regression testing, and writing BDD scenarios within Agile/Scrum teams.
 
-Before specializing in Quality Assurance, I worked in **full-stack development**, using Angular, TypeScript, PHP, and Laravel.
-
-This development background helps me understand application architecture, investigate defects, analyze business rules, and build maintainable test automation.
+Before specializing in Quality Assurance, I worked in **full-stack development** with Angular, TypeScript, PHP, and Laravel. This background helps me understand application architecture, investigate defects, analyze business rules, and develop maintainable test automation.
 
 Working with healthcare software has strengthened my understanding of system reliability, data integrity, and the importance of validating business-critical workflows.
 
@@ -65,7 +63,7 @@ Working with healthcare software has strengthened my understanding of system rel
 | 📈 **Performance Testing** | Apache JMeter |
 | 🗄️ **Database Testing** | Oracle SQL, data validation, and integrity checks |
 | 🏥 **Healthcare Software** | Tasy ERP, business rules, and critical workflows |
-| ✅ **Quality Assurance** | Functional, exploratory, regression, and BDD testing |
+| ✅ **Quality Assurance** | Functional testing, exploratory testing, regression testing, and BDD |
 | ⚙️ **Agile & Collaboration** | Azure DevOps, Jira, Git, and Scrum |
 
 ---
@@ -92,32 +90,16 @@ Web application test automation using Robot Framework.
 
 ---
 
-## 🎓 Education
-
-- 📚 **Postgraduate Studies in Software Engineering with Agile Methodologies** — Faculdade Líbano (In Progress, 2026–2027)
-- ✅ **MBA in Software Quality Management** — FAVENI
-- 🔐 **MBA in Information Security** — Descomplica
-- 📱 **Postgraduate Degree in Multiplatform Mobile Application Development** — Descomplica
-- 🎓 **Degree in Internet Systems** — Estácio
-
-### 🏅 Certifications & Professional Development
-
-- ✅ **Tasy FUNDAMENTALS** — Philips
-- 🧪 **Cypress UI Test Automation** — Coursera
-- 📖 **ISTQB CTFL** — Preparing for Certification
-
----
-
 ## 🏗️ Engineering Principles
 
 | Principle | Engineering Approach |
 |---|---|
 | ✅ **Correctness** | Validate system behavior against requirements and business rules |
 | 🎯 **Risk-Based Testing** | Prioritize critical scenarios and potential failure points |
-| 🧩 **Maintainability** | Build readable, reusable, and reliable test automation |
+| 🧩 **Maintainability** | Build readable, reusable, and maintainable test automation |
 | 🔄 **Repeatability** | Ensure consistent and reproducible test execution |
 | 🛡️ **Security** | Protect sensitive information, credentials, and test environments |
-| 📊 **Traceability** | Connect requirements, test scenarios, defects, and results |
+| 📊 **Traceability** | Connect requirements, test scenarios, defects, and execution results |
 | 🔍 **Failure Analysis** | Investigate unexpected behavior and identify root causes |
 | 📖 **Documentation** | Maintain clear test evidence and technical documentation |
 
@@ -134,9 +116,9 @@ Web application test automation using Robot Framework.
 
 I use **Claude and ChatGPT** as part of my professional quality engineering workflow.
 
-These tools support my technical work while complementing my experience in test automation, software analysis, and quality assurance.
+These tools support technical analysis, test automation, and problem-solving while complementing my experience in software testing and quality assurance.
 
-AI-generated suggestions require technical review, validation, and independent engineering judgment.
+AI-generated suggestions require technical review, independent validation, and appropriate testing. Confidential information and sensitive data must remain protected throughout the process.
 
 **Artificial Intelligence supports quality engineering. It does not replace professional judgment.**
 
